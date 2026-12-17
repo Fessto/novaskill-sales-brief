@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """Собирает заготовку Google Таблицы: листы «Задание №1» и «Задача 2»."""
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
@@ -16,7 +16,7 @@ CONCLUSION = (
     "2 в резерве, 7 в смене) с вечерними сменами 18:30–22:30 и SLA первого касания ≤ 15 минут закроет "
     "поток августа; пиковые два дня запусков выгоднее закрывать гибким контуром, а не раздувать штат."
 )
-TIME_SPENT = "≈ 45 минут активной работы (одна сессия)"
+TIME_SPENT = "≈ 1 час активной работы (одна сессия)"
 AI_TOOLS = (
     "OpenCode (агент DeepSeek V4.1 Flash) — код, тексты, расчёты, ревью вёрстки и тестирование; "
     "GitHub Pages — публикация; Google Apps Script + Telegram Bot API — бот и запись в таблицу; "
